@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psalms Coffee – concept de redesign (neoficial) | AURORA STUDIO</title>
+<meta name="description" content="Concept neoficial de redesign realizat de AURORA STUDIO pentru Psalms Coffee, o cafenea creștină din Hemby Bridge, Carolina de Nord. Fără afiliere sau aprobare din partea Psalms Coffee.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="AURORA STUDIO">
+<meta name="theme-color" content="#0B0907">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AURORA STUDIO">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Psalms Coffee – concept de redesign (neoficial)">
+<meta property="og:description" content="Concept neoficial de redesign realizat de AURORA STUDIO. Fără afiliere sau aprobare din partea Psalms Coffee.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1200&h=630&q=70">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodoni-moda-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image"
+  href="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1600&q=70"
+  imagesrcset="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=800&h=1200&q=65 800w, https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=2400&q=65 2400w"
+  imagesizes="100vw">
+<link rel="stylesheet" href="css/styles.css">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion');try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('psalms-lang');if(l==='en'){document.documentElement.lang='en';document.documentElement.classList.add('i18n-pending')}}catch(e){}</script>
+
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Sari la conținut</a>
+
+<!-- ============ HEADER ============ -->
+<header class="masthead" data-masthead>
+  <div class="masthead__inner">
+    <a class="brand" href="#top" aria-label="Psalms Coffee, înapoi sus" data-i18n-aria-label="a.brand">
+      <span class="brand__word">Psalms</span>
+      <span class="brand__sub">Coffee</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal" data-i18n-aria-label="a.navprimary">
+      <ul class="nav__list">
+        <li><a href="#story" data-i18n="nav.story">Povestea noastră</a></li>
+        <li><a href="#featured">Be Mine</a></li>
+        <li><a href="#menu" data-i18n="nav.menu">Meniu</a></li>
+        <li><a href="#visit" data-i18n="nav.visit">Vizită</a></li>
+      </ul>
+    </nav>
+
+    <div class="masthead__actions">
+      <div class="lang" role="group" aria-label="Limbă / Language" data-lang-switch><button type="button" class="lang__btn" lang="ro" data-lang="ro" aria-pressed="true">RO</button><span class="lang__sep" aria-hidden="true">/</span><button type="button" class="lang__btn" lang="en" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn--line btn--sm masthead__visit" href="#visit" data-i18n="nav.planvisit">Planifică o vizită</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Deschide meniul" data-i18n-aria-label="a.burger" data-burger>
+        <span class="burger__lines" aria-hidden="true"><span></span><span></span></span>
+        <span class="burger__label" data-i18n="nav.burger">Meniu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer" data-drawer hidden>
+  <nav class="drawer__nav" aria-label="Navigare mobilă" data-i18n-aria-label="a.navmobile">
+    <ol>
+      <li><a href="#story" data-drawer-link><span data-i18n="nav.story">Povestea noastră</span></a></li>
+      <li><a href="#featured" data-drawer-link><span>Be Mine</span></a></li>
+      <li><a href="#menu" data-drawer-link><span data-i18n="nav.themenu">Meniul</span></a></li>
+      <li><a href="#atmosphere" data-drawer-link><span data-i18n="nav.room">Atmosfera</span></a></li>
+      <li><a href="#visit" data-drawer-link><span data-i18n="nav.visit">Vizită</span></a></li>
+    </ol>
+  </nav>
+  <div class="drawer__foot">
+    <div class="lang" role="group" aria-label="Limbă / Language" data-lang-switch><button type="button" class="lang__btn" lang="ro" data-lang="ro" aria-pressed="true">RO</button><span class="lang__sep" aria-hidden="true">/</span><button type="button" class="lang__btn" lang="en" data-lang="en" aria-pressed="false">EN</button></div>
+    <p class="drawer__verse" data-i18n="verse.34"><em>„Gustați și vedeți ce bun este Domnul!”</em> <cite>Psalmul 34:8</cite></p>
+    <p class="drawer__meta">5904 Indian Trail Fairview Rd<br>Indian Trail, NC 28079</p>
+    <div class="drawer__cta">
+      <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Psalms+Coffee+5904+Indian+Trail+Fairview+Rd+Indian+Trail+NC+28079" target="_blank" rel="noopener" data-i18n="cta.directions">Vezi traseul</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO (dark) ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__media" aria-hidden="true">
+    <img class="hero__img"
+      src="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1600&q=70"
+      srcset="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=800&h=1200&q=65 800w,
+              https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1600&q=70 1600w,
+              https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=2400&q=65 2400w"
+      sizes="100vw" alt="" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <h1 class="hero__title" id="hero-title">
+      <span class="line"><span data-i18n="hero.taste">Gustați</span></span>
+      <span class="line"><span><em data-i18n="hero.see">și vedeți.</em></span></span>
+    </h1>
+    <p class="hero__cite" data-i18n="verse.34"><em>„Gustați și vedeți ce bun este Domnul!”</em> <cite>Psalmul 34:8</cite></p>
+    <p class="hero__lede" data-i18n="hero.lede">O cafenea înrădăcinată în credință, în Hemby Bridge, Carolina de Nord. Latte-uri de autor, matcha și patiserie proaspătă, servite cu har, într-un loc făcut pentru liniște.</p>
+    <div class="hero__cta">
+      <a class="btn btn--gold" href="#menu"><span data-i18n="cta.menu">Descoperă meniul</span>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn--ghost" href="#visit" data-i18n="cta.planvisit">Planifică-ți vizita</a>
+    </div>
+  </div>
+
+  <div class="hero__bar">
+    <p class="hero__loc">5904 Indian Trail Fairview Rd · Indian Trail, NC</p>
+    <a class="hero__scroll" href="#story" aria-label="Derulează la povestea noastră" data-i18n-aria-label="a.scroll">
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ STORY (ivory) ============ -->
+<section class="story light" id="story" aria-labelledby="story-title">
+  <div class="wrap story__grid">
+    <div class="story__text">
+      <h2 class="display" id="story-title" data-i18n="story.title">Fiecare ceașcă,<br><em>o ofrandă.</em></h2>
+      <div class="prose">
+        <p class="dropcap" data-i18n="story.p1">Psalms Coffee este o cafenea de cartier din Hemby Bridge, Carolina de Nord, clădită pe o convingere simplă: că o ceașcă obișnuită, făcută cu grijă, poate fi un act de închinare.</p>
+        <p data-i18n="story.p2">Turnăm espresso și matcha încet și cu intenție, ținem vitrina cu patiserie plină și păstrăm o încăpere liniștită, făcută pentru zăbovit. Fiecare ceașcă, de la un simplu Americano la un latte de sezon, e pregătită așa cum ai pregăti-o pentru un prieten. Nu e o temă. E o aducere-aminte a ceea ce am primit și a ceea ce sperăm să iei cu tine.</p>
+      </div>
+      <blockquote class="verse">
+        <p data-i18n="verse.23">„Îmi ungi capul cu untdelemn, și <em>paharul meu este plin de dă peste el.</em>”</p>
+        <cite data-i18n="cite.23">Psalmul 23:5</cite>
+      </blockquote>
+    </div>
+
+    <div class="story__plates">
+      <figure class="plate plate--tall" data-reveal>
+        <img src="assets/img/psalms-whipped-latte-1200.jpg" srcset="assets/img/psalms-whipped-latte-700.jpg 700w, assets/img/psalms-whipped-latte-1200.jpg 1200w" sizes="(min-width: 900px) 34vw, 80vw" width="1500" height="2000" loading="lazy" decoding="async" alt="Un latte cu gheață, frișcă și firimituri, ținut în mână în fața firmei luminate Psalms Coffee" data-i18n-alt="alt.real1">
+      </figure>
+      <figure class="plate plate--small" data-reveal>
+        <img src="https://images.unsplash.com/photo-1555763349-9aff11347d68?auto=format&fit=crop&w=700&h=560&q=70"
+          srcset="https://images.unsplash.com/photo-1555763349-9aff11347d68?auto=format&fit=crop&w=480&h=384&q=70 480w,
+                  https://images.unsplash.com/photo-1555763349-9aff11347d68?auto=format&fit=crop&w=700&h=560&q=70 700w"
+          sizes="(min-width: 900px) 22vw, 60vw" width="700" height="560" loading="lazy" decoding="async"
+          alt="O carte deschisă lângă o ceașcă de cafea, pe o masă întunecată" data-i18n-alt="alt.book">
+        <figcaption data-i18n="story.caption">Timp de liniște, păstrat zilnic.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BE MINE — FEATURED (espresso) ============ -->
+<section class="sig dark" id="featured" aria-labelledby="sig-title">
+  <div class="wrap">
+    <header class="sig__head">
+      <h2 class="display" id="sig-title">Be Mine</h2>
+      <div class="sig__intro">
+        <p data-i18n="sig.intro">Meniul nostru special: cinci băuturi pentru cei dragi, fiecare însoțită de psalmul care o cântă.</p>
+        <p class="sig__verse" data-i18n="verse.song"><em>„Preaiubitul meu este al meu, și eu sunt a lui.”</em> <cite>Cântarea Cântărilor 2:16</cite></p>
+      </div>
+    </header>
+
+    <div class="sig__body">
+      <ol class="sig__list" data-sig-list>
+        <li class="sig__item is-active" data-sig="0">
+          <figure class="sig__thumb"><img src="https://images.unsplash.com/photo-1578632352280-70ad666425e5?auto=format&fit=crop&w=800&h=600&q=70" width="800" height="600" loading="lazy" decoding="async" alt="Latte presărat cu inimioare de cacao" data-i18n-alt="alt.f0"></figure>
+          <h3 class="sig__name"><button class="sig__trigger" type="button" aria-pressed="true">Chocolate Strawberry Latte</button></h3>
+          <p class="sig__price">$6.00</p>
+          <p class="sig__desc" data-i18n="sig.d0">Ciocolată și căpșuni, îmbinate cu espresso și lapte spumat.</p>
+          <p class="sig__psalm" data-i18n="sig.p0"><em>„Desfătări veșnice sunt în dreapta Ta.”</em> <cite>Psalmul 16:11</cite></p>
+        </li>
+        <li class="sig__item" data-sig="1">
+          <figure class="sig__thumb"><img src="https://images.unsplash.com/photo-1579285466670-006e66e6055e?auto=format&fit=crop&w=800&h=600&q=70" width="800" height="600" loading="lazy" decoding="async" alt="Latte cu o inimă desenată în spumă, într-o ceașcă închisă la culoare" data-i18n-alt="alt.f1"></figure>
+          <h3 class="sig__name"><button class="sig__trigger" type="button" aria-pressed="false">Honey Heart Latte</button></h3>
+          <p class="sig__price">$6.00</p>
+          <p class="sig__desc" data-i18n="sig.d1">Espresso și lapte spumat, îndulcite cu miere și turnate cu o inimă.</p>
+          <p class="sig__psalm" data-i18n="sig.p1"><em>„Ce dulci sunt cuvintele Tale pentru cerul gurii mele! Mai dulci decât mierea în gura mea!”</em> <cite>Psalmul 119:103</cite></p>
+        </li>
+        <li class="sig__item" data-sig="2">
+          <figure class="sig__thumb"><img src="https://images.unsplash.com/photo-1638543284847-3a6bed3e1689?auto=format&fit=crop&w=800&h=600&q=70" width="800" height="600" loading="lazy" decoding="async" alt="Sirop chihlimbariu turnat într-o băutură cu cafea" data-i18n-alt="alt.f2"></figure>
+          <h3 class="sig__name"><button class="sig__trigger" type="button" aria-pressed="false">Maple Kissed Latte</button></h3>
+          <p class="sig__price">$6.00</p>
+          <p class="sig__desc" data-i18n="sig.d2">Espresso și lapte spumat, cu un sărut de sirop de arțar.</p>
+          <p class="sig__psalm" data-i18n="sig.p2"><em>„Dreptatea și pacea se sărută.”</em> <cite>Psalmul 85:10</cite></p>
+        </li>
+        <li class="sig__item" data-sig="3">
+          <figure class="sig__thumb"><img src="https://images.unsplash.com/photo-1770164491218-995e4347e98f?auto=format&fit=crop&w=800&h=600&q=70" width="800" height="600" loading="lazy" decoding="async" alt="O băutură roz turnată peste gheață" data-i18n-alt="alt.f3"></figure>
+          <h3 class="sig__name"><button class="sig__trigger" type="button" aria-pressed="false">Pretty in Pink Drink</button></h3>
+          <p class="sig__price">$4.00</p>
+          <p class="sig__desc" data-i18n="sig.d3">O băutură roz, dulce și delicată, servită cu gheață.</p>
+          <p class="sig__psalm" data-i18n="sig.p3"><em>„Să privesc frumusețea Domnului.”</em> <cite>Psalmul 27:4</cite></p>
+        </li>
+        <li class="sig__item" data-sig="4">
+          <figure class="sig__thumb"><img src="https://images.unsplash.com/photo-1766426910014-63a302fa137e?auto=format&fit=crop&w=800&h=600&q=70" width="800" height="600" loading="lazy" decoding="async" alt="Matcha latte cu desen în spumă" data-i18n-alt="alt.f4"></figure>
+          <h3 class="sig__name"><button class="sig__trigger" type="button" aria-pressed="false">Sweetheart Matcha</button></h3>
+          <p class="sig__price">$6.00</p>
+          <p class="sig__desc" data-i18n="sig.d4">Matcha și lapte, îndulcite pentru persoana dragă.</p>
+          <p class="sig__psalm" data-i18n="sig.p4"><em>„Domnul să-ți fie desfătarea, și El îți va da tot ce-ți dorește inima.”</em> <cite>Psalmul 37:4</cite></p>
+        </li>
+      </ol>
+
+      <div class="sig__stage" aria-hidden="true" data-sig-stage>
+        <img class="is-active" src="https://images.unsplash.com/photo-1578632352280-70ad666425e5?auto=format&fit=crop&w=1100&h=1400&q=72" alt="" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1579285466670-006e66e6055e?auto=format&fit=crop&w=1100&h=1400&q=72" alt="" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1638543284847-3a6bed3e1689?auto=format&fit=crop&w=1100&h=1400&q=72" alt="" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1770164491218-995e4347e98f?auto=format&fit=crop&w=1100&h=1400&q=72" alt="" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1766426910014-63a302fa137e?auto=format&fit=crop&w=1100&h=1400&q=72" alt="" loading="lazy" decoding="async">
+        <p class="sig__caption" data-sig-caption>Chocolate Strawberry Latte</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU (ivory) ============ -->
+<section class="menu light" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <header class="menu__head">
+      <h2 class="display" id="menu-title" data-i18n="menu.title">Meniul</h2>
+      <p class="menu__intro" data-i18n="menu.intro">Cafea, ceai și matcha, patiserie proaspătă, ceva bun pentru cei mici și produse Psalms de luat acasă.</p>
+      <div class="menu__tabs" role="tablist" aria-label="Categorii meniu" data-i18n-aria-label="a.tabs" data-tabs>
+        <button role="tab" id="tab-coffee" aria-selected="true" aria-controls="menu-panel" data-filter="coffee" data-i18n="tab.coffee">Cafea</button>
+        <button role="tab" id="tab-noncoffee" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-filter="noncoffee" data-i18n="tab.noncoffee">Fără cafea</button>
+        <button role="tab" id="tab-pastry" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-filter="pastry" data-i18n="tab.pastry">Patiserie</button>
+        <button role="tab" id="tab-kids" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-filter="kids" data-i18n="tab.kids">Copii</button>
+        <button role="tab" id="tab-retail" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-filter="retail" data-i18n="tab.retail">Magazin</button>
+      </div>
+    </header>
+
+    <div class="menu__panel" id="menu-panel" role="tabpanel" aria-labelledby="tab-coffee" data-panel>
+      <ul class="menu__list">
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Cafea neagră într-o cană albă" data-i18n-alt="alt.americano"><h3 class="dish__name">Americano</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.25</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Breve cremos într-o ceașcă de ceramică" data-i18n-alt="alt.breve"><h3 class="dish__name">Breve</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1783665919506-a3943fe890e8?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Espresso agitat cu gheață și lapte, într-un pahar striat" data-i18n-alt="alt.shaken"><h3 class="dish__name" data-i18n="dish.shaken">Espresso agitat cu zahăr brun</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$5.75</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1506372023823-741c83b836fe?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Cappuccino pe farfurioară" data-i18n-alt="alt.capp"><h3 class="dish__name">Cappuccino</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.50</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1579888071069-c107a6f79d82?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Caramel macchiato în straturi, într-un pahar" data-i18n-alt="alt.macch"><h3 class="dish__name">Caramel Macchiato</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1724198217375-f298dc745f55?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Latte cu batoane de scorțișoară" data-i18n-alt="alt.cinlatte"><h3 class="dish__name">Cinnamon Roll Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1610891639877-eb78bcb416b5?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Cafea la filtru într-o carafă de sticlă" data-i18n-alt="alt.drip"><h3 class="dish__name" data-i18n="dish.coffee">Cafea la filtru</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1608070734668-e74dc3dda037?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Un biscuit înmuiat într-un latte" data-i18n-alt="alt.cookielatte"><h3 class="dish__name">Cookie Butter Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1599648918269-be678fd72631?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Cortado într-un pahar scund" data-i18n-alt="alt.cortado"><h3 class="dish__name">Cortado</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Espresso curgând din portafiltru" data-i18n-alt="alt.double"><h3 class="dish__name" data-i18n="dish.double">Espresso dublu</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1611564494260-6f21b80af7ea?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Flat white cu desen în spumă, pe o masă de lemn" data-i18n-alt="alt.flat"><h3 class="dish__name">Flat White</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$5.50</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Latte cu desen în formă de frunză" data-i18n-alt="alt.latte"><h3 class="dish__name">Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$5.25</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1681838853984-697bbb001257?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Latte cu desen în spumă, lângă biscuiți" data-i18n-alt="alt.teddy"><h3 class="dish__name">Teddy Graham Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="coffee">
+          <img class="dish__img" src="https://images.unsplash.com/photo-1741321725204-13e3452ff7fc?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Latte cremos presărat cu scorțișoară" data-i18n-alt="alt.vanilla"><h3 class="dish__name" data-i18n="dish.vanilla">Latte cu vanilie și scorțișoară</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1537188531050-d32d2ae14865?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Chai latte condimentat într-o ceașcă închisă la culoare" data-i18n-alt="alt.chai"><h3 class="dish__name">Chai Tea Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Matcha latte într-o ceașcă albă" data-i18n-alt="alt.cbmatcha"><h3 class="dish__name">Cookie Butter Matcha</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.50</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1583898350903-99fa829dad3d?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Suc roz cu gheață și citrice" data-i18n-alt="alt.dirty"><h3 class="dish__name">Dirty Soda / Alani</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1627998691167-4dab0dfcae9f?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Cafea rece mixată, cu frișcă deasupra" data-i18n-alt="alt.frap"><h3 class="dish__name">Frappuccino</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1517578239113-b03992dcdd25?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Ciocolată caldă în ceașcă, pe farfurioară" data-i18n-alt="alt.hotchoc"><h3 class="dish__name" data-i18n="dish.hotchoc">Ciocolată caldă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1617543414010-212c4537604d?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Ceai cald într-o ceașcă de porțelan" data-i18n-alt="alt.tea"><h3 class="dish__name" data-i18n="dish.tea">Ceai cald</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1623084921164-4a8c5c37a912?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Limonadă cu felii de lămâie" data-i18n-alt="alt.lemonade"><h3 class="dish__name" data-i18n="dish.lemonade">Limonadă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1643660089917-3074ad9d046e?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="London Fog spumos, latte cu ceai" data-i18n-alt="alt.fog"><h3 class="dish__name">London Fog</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$5.00</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1631308491952-040f80133535?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Matcha turnat în lapte, peste gheață" data-i18n-alt="alt.matcha"><h3 class="dish__name">Matcha Latte</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$5.50</span>
+        </li>
+        <li class="dish" data-cat="noncoffee" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1568657624422-1b8713e79461?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Sucuri colorate la sticlă" data-i18n-alt="alt.soda"><h3 class="dish__name" data-i18n="dish.soda">Suc carbogazos</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$2.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="noncoffee" hidden>
+          <h3 class="dish__name" data-i18n="dish.water">Apă la sticlă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$1.50</span>
+        </li>
+        <li class="dish dish--plain" data-cat="noncoffee" hidden>
+          <h3 class="dish__name" data-i18n="dish.cupwater">Pahar cu apă</h3><span class="dish__dots" aria-hidden="true"></span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1607260551049-a70ff6910e24?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Plăcintă cu mere pe o farfurie, lângă o cafea" data-i18n-alt="alt.turnover"><h3 class="dish__name" data-i18n="dish.turnover">Plăcintă cu mere</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Rulouri cu scorțișoară glazurate, pe o farfurie închisă la culoare" data-i18n-alt="alt.cinroll"><h3 class="dish__name" data-i18n="dish.cinroll">Rulou cu scorțișoară</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1671759545288-2d7fa26d6b9e?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Danish cu fructe lângă o cafea" data-i18n-alt="alt.danish"><h3 class="dish__name">Danish</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1786052596281-63149bee7ad5?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Rulou cu scorțișoară glazurat" data-i18n-alt="alt.gfroll"><h3 class="dish__name" data-i18n="dish.gfroll">Rulou cu scorțișoară fără gluten</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$6.00</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1637861004744-0f846ef2df40?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Brioșe pe o masă întunecată" data-i18n-alt="alt.muffin"><h3 class="dish__name" data-i18n="dish.muffin">Brioșă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.50</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1558455806-316856e5b499?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Un teanc de biscuiți moi" data-i18n-alt="alt.creme"><h3 class="dish__name" data-i18n="dish.creme">Biscuit cu ovăz și cremă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.50</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1773399159452-0b9b205c751f?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="O felie de prăjitură streusel" data-i18n-alt="alt.streusel"><h3 class="dish__name" data-i18n="dish.streusel">Prăjitură streusel</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1583743089695-4b816a340f82?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Biscuiți cu bucăți de ciocolată" data-i18n-alt="alt.ccc"><h3 class="dish__name" data-i18n="dish.ccc">Biscuit cu bucăți de ciocolată</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$2.50</span>
+        </li>
+        <li class="dish" data-cat="pastry" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1634188023593-ea1de05034c7?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Biscuiți cu ornamente colorate" data-i18n-alt="alt.clown"><h3 class="dish__name" data-i18n="dish.clown">Biscuit clovn</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$4.00</span>
+        </li>
+        <li class="dish" data-cat="kids" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Băutură mixată cu frișcă și biscuiți" data-i18n-alt="alt.kfrap"><h3 class="dish__name" data-i18n="dish.kfrap">Frappuccino pentru copii</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="kids" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Ciocolată caldă turnată într-o cană" data-i18n-alt="alt.khot"><h3 class="dish__name" data-i18n="dish.khot">Ciocolată caldă pentru copii</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$3.00</span>
+        </li>
+        <li class="dish" data-cat="kids" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Limonadă cu lămâie și mentă" data-i18n-alt="alt.klemon"><h3 class="dish__name" data-i18n="dish.klemon">Limonadă pentru copii</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$2.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="kids" hidden>
+          <h3 class="dish__name" data-i18n="dish.kjuice">Suc la cutie pentru copii</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$1.50</span>
+        </li>
+        <li class="dish dish--plain" data-cat="kids" hidden>
+          <h3 class="dish__name" data-i18n="dish.kmilk">Lapte pentru copii</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$2.00</span>
+        </li>
+        <li class="dish" data-cat="retail" hidden>
+          <img class="dish__img" src="https://images.unsplash.com/photo-1683309137827-1d7dc7ed7649?auto=format&fit=crop&w=320&h=400&q=70" width="160" height="200" loading="lazy" decoding="async" alt="Boabe de cafea prăjite" data-i18n-alt="alt.beans"><h3 class="dish__name" data-i18n="dish.beans">Cafea boabe Nightswim</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$18.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.origcrew">Bluză Psalms Original</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$50.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.crew">Bluză</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$30.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.hat">Șapcă</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$25.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.tshirt">Tricou</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$22.00</span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.tote">Geantă de pânză</h3><span class="dish__dots" aria-hidden="true"></span>
+        </li>
+        <li class="dish dish--plain" data-cat="retail" hidden>
+          <h3 class="dish__name" data-i18n="dish.sticker">Autocolant</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">$2.00</span>
+        </li>
+      </ul>
+      <div class="menu__foot">
+        <p class="menu__note" data-i18n="menu.note">Prețurile și disponibilitatea se pot schimba. Vă rugăm să ne spuneți despre orice alergie.</p>      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ATMOSPHERE (black) ============ -->
+<section class="room dark" id="atmosphere" aria-labelledby="room-title">
+  <div class="wrap room__grid">
+    <figure class="room__main" data-reveal>
+      <img src="https://images.unsplash.com/photo-1770739538932-433941c1267e?auto=format&fit=crop&w=1400&h=1000&q=70"
+        srcset="https://images.unsplash.com/photo-1770739538932-433941c1267e?auto=format&fit=crop&w=800&h=600&q=70 800w,
+                https://images.unsplash.com/photo-1770739538932-433941c1267e?auto=format&fit=crop&w=1400&h=1000&q=70 1400w"
+        sizes="(min-width: 900px) 58vw, 100vw" width="1400" height="1000" loading="lazy" decoding="async"
+        alt="Interior de cafenea cald și discret luminat, cu mese și scaune" data-i18n-alt="alt.room">
+    </figure>
+
+    <div class="room__text">
+      <h2 class="display" id="room-title"><em data-i18n="room.title">Opriți-vă.</em></h2>
+      <p class="room__cite" data-i18n="verse.46"><em>„Opriți-vă, și să știți că Eu sunt Dumnezeu.”</em> <cite>Psalmul 46:10</cite></p>
+      <p class="room__lede" data-i18n="room.lede">O încăpere liniștită, cu lumină caldă și loc pentru o dimineață fără grabă. Rămâi o oră cu o carte și încă o ceașcă, sau ia-ți cafeaua și pleacă în pace.</p>
+    </div>
+
+    <figure class="room__lamp" data-reveal>
+      <img src="https://images.unsplash.com/photo-1572982270699-473dfa34d7e7?auto=format&fit=crop&w=700&h=900&q=70" width="700" height="900" loading="lazy" decoding="async" alt="O lampă suspendată care luminează o încăpere întunecată" data-i18n-alt="alt.lamp">
+    </figure>
+    <figure class="room__people" data-reveal>
+      <img src="assets/img/psalms-cold-foam-latte-1200.jpg" srcset="assets/img/psalms-cold-foam-latte-700.jpg 700w, assets/img/psalms-cold-foam-latte-1200.jpg 1200w" sizes="(min-width: 900px) 50vw, 90vw" width="1290" height="1290" loading="lazy" decoding="async" alt="Un latte cu gheață și spumă rece într-un pahar Psalms Coffee, în fața tejghelei" data-i18n-alt="alt.real2">
+    </figure>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY (ivory) ============ -->
+<section class="kin light" id="community" aria-labelledby="kin-title">
+  <div class="wrap kin__grid">
+    <blockquote class="kin__verse">
+      <p id="kin-title" data-i18n="verse.133">„Iată, ce plăcut și ce dulce este să locuiască <em>frații împreună!</em>”</p>
+      <cite data-i18n="cite.133">Psalmul 133:1</cite>
+    </blockquote>
+    <div class="kin__side">
+      <figure class="kin__img">
+        <img src="assets/img/psalms-mocha-crumble-1200.jpg" srcset="assets/img/psalms-mocha-crumble-700.jpg 700w, assets/img/psalms-mocha-crumble-1200.jpg 1200w" sizes="(min-width: 900px) 30vw, 90vw" width="2000" height="2000" loading="lazy" decoding="async" alt="O băutură cu cafea, sos de ciocolată și firimituri de biscuit, în fața firmei Psalms Coffee" data-i18n-alt="alt.real3">
+      </figure>
+      <p data-i18n="kin.p">Psalms este un loc de întâlnire la fel de mult ca o cafenea: pentru prieteni care se revăd, pentru timp de liniște cu Scriptura, pentru vecini care devin obișnuiți ai casei. Trage un scaun; la masa noastră e mereu loc.</p>
+      <a class="link-cta" href="#visit" data-i18n="cta.planvisit">Planifică-ți vizita</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT (espresso) ============ -->
+<section class="visit dark" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit__grid">
+    <div class="visit__info">
+      <h2 class="display" id="visit-title" data-i18n="visit.title">Intră <em>la noi.</em></h2>
+      <address class="visit__addr">5904 Indian Trail Fairview Rd<br>Indian Trail, NC 28079</address>
+      <p class="visit__area" data-i18n="visit.area">În zona Hemby Bridge din Indian Trail, Carolina de Nord</p>
+      <p class="visit__lede" data-i18n="visit.soon">Programul va fi publicat aici în curând.</p>
+      <div class="visit__cta">
+        <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Psalms+Coffee+5904+Indian+Trail+Fairview+Rd+Indian+Trail+NC+28079" target="_blank" rel="noopener"><span data-i18n="cta.directions">Vezi traseul</span>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="visit__map">
+      <iframe title="Hartă cu locația Psalms Coffee, 5904 Indian Trail Fairview Rd, Indian Trail, NC" data-i18n-title="a.map"
+        src="https://www.google.com/maps?q=Psalms+Coffee,+5904+Indian+Trail+Fairview+Rd,+Indian+Trail,+NC+28079&amp;z=16&amp;output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER (black) ============ -->
+<footer class="foot" aria-labelledby="foot-title">
+  <div class="wrap">
+    <p class="foot__verse" data-i18n="verse.118"><em>„Aceasta este ziua pe care a făcut-o Domnul: să ne bucurăm și să ne veselim în ea!”</em> <cite>Psalmul 118:24</cite></p>
+    <h2 class="foot__mark" id="foot-title">Psalms <span>Coffee</span></h2>
+    <div class="foot__cols">
+      <div>
+        <h3 data-i18n="foot.visit">Locație</h3>
+        <p>5904 Indian Trail Fairview Rd<br>Indian Trail, NC 28079</p>
+        <p><a class="foot__dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Psalms+Coffee+5904+Indian+Trail+Fairview+Rd+Indian+Trail+NC+28079" target="_blank" rel="noopener" data-i18n="cta.directions">Vezi traseul</a></p>
+      </div>
+      <nav aria-label="Subsol" data-i18n-aria-label="a.footnav">
+        <h3 data-i18n="foot.explore">Explorează</h3>
+        <ul>
+          <li><a href="#story" data-i18n="nav.story">Povestea noastră</a></li>
+          <li><a href="#featured">Be Mine</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Meniu</a></li>
+          <li><a href="#visit" data-i18n="nav.visit">Vizită</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot__base">
+      <p class="foot__disclaimer" data-i18n="foot.disclaimer">Concept neoficial de redesign realizat de AURORA STUDIO — fără afiliere sau aprobare din partea Psalms Coffee.</p>
+      <p data-i18n="foot.credits">Citate biblice: traducerea Cornilescu (RO) și King James Version (EN). Fotografii cu băuturi de la Psalms Coffee; alte fotografii prin Unsplash.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
